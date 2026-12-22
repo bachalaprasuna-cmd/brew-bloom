@@ -1,0 +1,351 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5EBDD;
+    color: #35251F;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation */
+
+header {
+    background: #35251F;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #F5EBDD;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+}
+
+.nav-links a:hover {
+    color: #D6A16B;
+}
+
+.nav-btn, .btn {
+    display: inline-block;
+    background: #A56A40;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-btn:hover, .btn:hover {
+    background: #75472F;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+      linear-gradient(rgba(0,0,0,.55),
+                      rgba(0,0,0,.55)),
+      url("../images/hero-coffee.jpg");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    max-width: 600px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.tagline {
+    color: #A56A40;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Common Sections */
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+/* About */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.about-image, .about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about-content p {
+    margin-bottom: 25px;
+}
+
+/* Menu */
+
+.menu {
+    background: #EBDCCB;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food-card {
+    width: 250px;
+    background: #FFF9F1;
+    border-radius: 12px;
+    padding: 15px;
+    transition: transform .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-card h3 {
+    margin-top: 12px;
+}
+
+.food-card p {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #746257;
+}
+
+.food-card h4 {
+    color: #A56A40;
+    font-size: 20px;
+}
+
+/* Offer */
+
+.offer {
+    background: #73513D;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.offer h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+/* Gallery */
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform .3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+/* Reservation */
+
+.reservation {
+    background: #EBDCCB;
+}
+
+#bookingForm {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#bookingForm input {
+    padding: 15px;
+    border: 1px solid #D3C2B1;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#bookingMessage {
+    margin-top: 20px;
+    color: #73513D;
+}
+
+/* Contact */
+
+.contact p {
+    margin: 12px 0;
+}
+
+.contact a {
+    color: #A56A40;
+}
+
+/* Footer */
+
+footer {
+    background: #35251F;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    color: #D6A16B;
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #35251F;
+        flex-direction: column;
+        padding: 25px;
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .offer h2 {
+        font-size: 28px;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
